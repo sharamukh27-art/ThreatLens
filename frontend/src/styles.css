@@ -1,0 +1,72 @@
+@import 'tailwindcss';
+
+@theme {
+  --color-void: #070707;
+  --color-base: #0b0b0d;
+  --color-raised: #111113;
+  --color-char: #171719;
+  --color-line: #232327;
+  --color-line2: #34343a;
+  --color-signal: #ff5a1f;
+  --color-amber: #ff8a32;
+  --color-glow: #ffb15c;
+  --color-ink: #f5f3f0;
+  --color-mute: #9b9b9f;
+  --color-danger: #ff3939;
+  --color-warn: #ffad42;
+  --color-ok: #62d99b;
+  --color-ice: #62d8e8;
+  --font-display: 'Space Grotesk Variable', 'Space Grotesk', system-ui, sans-serif;
+  --font-sans: 'Inter Variable', Inter, system-ui, sans-serif;
+  --font-mono: 'IBM Plex Mono', ui-monospace, monospace;
+  --font-tele: 'Space Mono', ui-monospace, monospace;
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+@layer base {
+  html { background: var(--color-void); color-scheme: dark; scrollbar-color: #34343a transparent; }
+  body { font-family: var(--font-sans); color: var(--color-ink); font-size: 15px; line-height: 1.55; -webkit-font-smoothing: antialiased; }
+  h1, h2, h3 { font-family: var(--font-display); font-weight: 500; line-height: 1.12; letter-spacing: -0.02em; text-wrap: balance; }
+  button { cursor: pointer; }
+  button:disabled { cursor: not-allowed; }
+  :focus-visible { outline: 2px solid var(--color-glow); outline-offset: 2px; }
+  ::selection { background: var(--color-signal); color: #0b0b0d; }
+  input, select, textarea { font: inherit; }
+  @media (pointer: coarse) { input, select, textarea { font-size: 16px !important; } }
+}
+
+@layer components {
+  /* Metadata label: used for units, field names and state. */
+  .tag { font-family: var(--font-mono); font-size: 11px; letter-spacing: 0.06em; text-transform: uppercase; color: var(--color-mute); }
+  .tele { font-family: var(--font-tele); font-size: 12px; }
+  .value { font-family: var(--font-mono); overflow-wrap: anywhere; }
+  /* A slab: a flat dark block with one lit top edge, like the terrain tiles. */
+  .slab { background: var(--color-raised); box-shadow: inset 0 1px 0 #ffffff0d; }
+  .field { width: 100%; background: var(--color-base); border: 1px solid var(--color-line2); color: var(--color-ink); padding: 0 12px; min-height: 42px; transition: border-color 0.15s; }
+  textarea.field { padding-block: 10px; }
+  .field:hover { border-color: #4a4a52; }
+  .field:focus { outline: none; border-color: var(--color-signal); }
+  .field::placeholder { color: #75757b; }
+  .btn { display: inline-flex; align-items: center; justify-content: center; gap: 8px; min-height: 42px; padding: 0 18px; font-weight: 500; font-size: 14px; white-space: nowrap; transition: background-color 0.15s, color 0.15s, border-color 0.15s, opacity 0.15s; }
+  .btn:disabled { opacity: 0.45; }
+  .btn-hot { background: var(--color-signal); color: #0b0605; }
+  .btn-hot:hover:not(:disabled) { background: var(--color-amber); }
+  .btn-line { border: 1px solid var(--color-line2); color: var(--color-ink); }
+  .btn-line:hover:not(:disabled) { border-color: var(--color-amber); background: #ff5a1f12; }
+  .btn-quiet { color: var(--color-mute); padding-inline: 10px; }
+  .btn-quiet:hover:not(:disabled) { color: var(--color-ink); }
+  .row-link { transition: background-color 0.12s; }
+  .row-link:hover { background: #ffffff08; }
+}
+
+@keyframes scan { 0% { transform: translateX(-100%); } 100% { transform: translateX(350%); } }
+@keyframes ember { 0%, 100% { opacity: 1; } 50% { opacity: 0.35; } }
+@keyframes rise { from { opacity: 0; transform: translateY(10px); } }
+.scanning { position: relative; overflow: hidden; }
+.scanning::after { content: ''; position: absolute; inset: 0; width: 30%; background: linear-gradient(90deg, transparent, #ff5a1f40, transparent); animation: scan 1.3s linear infinite; }
+.ember { animation: ember 1.4s ease-in-out infinite; }
+.rise { animation: rise 0.55s var(--ease-out) both; }
+
+/* Reduced motion covers both the system setting and the in-app preference. */
+[data-motion='reduced'] *, [data-motion='reduced'] *::before, [data-motion='reduced'] *::after { animation-duration: 0.01ms !important; animation-iteration-count: 1 !important; transition-duration: 0.01ms !important; scroll-behavior: auto !important; }
+.recharts-surface:focus, .recharts-wrapper *:focus { outline: none; }

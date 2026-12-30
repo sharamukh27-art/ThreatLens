@@ -1,0 +1,10 @@
+node_modules/
+dist/
+dist-recorded/
+public-recorded/
+.venv/
+__pycache__/
+*.db*
+.env
+.pytest_cache/
+.DS_Store

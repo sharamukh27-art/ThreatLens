@@ -1,0 +1,2472 @@
+{
+ "notice": "SYNTHETIC DEMONSTRATION DATA. Reserved names and documentation address ranges only.",
+ "version": "1.0",
+ "sources": [
+  {
+   "key": "syn-atlas",
+   "name": "Atlas Passive DNS",
+   "reliability": 0.86,
+   "description": "Synthetic passive DNS and hosting history."
+  },
+  {
+   "key": "syn-harbor",
+   "name": "Harbor Reputation Exchange",
+   "reliability": 0.78,
+   "description": "Synthetic vendor reputation verdicts."
+  },
+  {
+   "key": "syn-meridian",
+   "name": "Meridian Certificate Observatory",
+   "reliability": 0.9,
+   "description": "Synthetic certificate transparency records."
+  },
+  {
+   "key": "syn-quill",
+   "name": "Quill Community Feed",
+   "reliability": 0.45,
+   "description": "Synthetic crowd-sourced feed. Noisy and often stale by design."
+  }
+ ],
+ "observations": [
+  {
+   "value": "emberpay-verify.test",
+   "type": "domain",
+   "source": "syn-atlas",
+   "day": -94,
+   "classification": "unknown",
+   "score": null,
+   "category": "dns",
+   "summary": "First passive DNS answer recorded for emberpay-verify.test.",
+   "report": "",
+   "tags": [],
+   "attributes": {
+    "dns": {
+     "a": [
+      "203.0.113.41",
+      "203.0.113.58"
+     ],
+     "ns": [
+      "ns1.larkspur.example"
+     ],
+     "ttl": 120
+    },
+    "whois": {
+     "registrar": "Larkspur Registrar",
+     "created_day": -96
+    }
+   }
+  },
+  {
+   "value": "emberpay-verify.test",
+   "type": "domain",
+   "source": "syn-meridian",
+   "day": -93,
+   "classification": "unknown",
+   "score": null,
+   "category": "certificate",
+   "summary": "Certificate observed on emberpay-verify.test (domain-validated, 90-day lifetime).",
+   "report": "",
+   "tags": [],
+   "attributes": {
+    "certificate": {
+     "fingerprint": "cert:48d898af42f9588af3dc38fd08d194a3ea71ed12f2e377d1808b0d5290f75425",
+     "kind": "domain-validated",
+     "lifetime_days": 90
+    }
+   }
+  },
+  {
+   "value": "account-northbank.test",
+   "type": "domain",
+   "source": "syn-atlas",
+   "day": -86,
+   "classification": "unknown",
+   "score": null,
+   "category": "dns",
+   "summary": "First passive DNS answer recorded for account-northbank.test.",
+   "report": "",
+   "tags": [],
+   "attributes": {
+    "dns": {
+     "a": [
+      "203.0.113.41"
+     ],
+     "ns": [
+      "ns1.larkspur.example"
+     ],
+     "ttl": 120
+    },
+    "whois": {
+     "registrar": "Larkspur Registrar",
+     "created_day": -88
+    }
+   }
+  },
+  {
+   "value": "account-northbank.test",
+   "type": "domain",
+   "source": "syn-meridian",
+   "day": -85,
+   "classification": "unknown",
+   "score": null,
+   "category": "certificate",
+   "summary": "Certificate observed on account-northbank.test (domain-validated, 90-day lifetime).",
+   "report": "",
+   "tags": [],
+   "attributes": {
+    "certificate": {
+     "fingerprint": "cert:48d898af42f9588af3dc38fd08d194a3ea71ed12f2e377d1808b0d5290f75425",
+     "kind": "domain-validated",
+     "lifetime_days": 90
+    }
+   }
+  },
+  {
+   "value": "invoice-portal-sync.test",
+   "type": "domain",
+   "source": "syn-atlas",
+   "day": -68,
+   "classification": "unknown",
+   "score": null,
+   "category": "dns",
+   "summary": "First passive DNS answer recorded for invoice-portal-sync.test.",
+   "report": "",
+   "tags": [],
+   "attributes": {
+    "dns": {
+     "a": [
+      "203.0.113.58"
+     ],
+     "ns": [
+      "ns1.larkspur.example"
+     ],
+     "ttl": 120
+    },
+    "whois": {
+     "registrar": "Larkspur Registrar",
+     "created_day": -70
+    }
+   }
+  },
+  {
+   "value": "invoice-portal-sync.test",
+   "type": "domain",
+   "source": "syn-meridian",
+   "day": -67,
+   "classification": "unknown",
+   "score": null,
+   "category": "certificate",
+   "summary": "Certificate observed on invoice-portal-sync.test (domain-validated, 90-day lifetime).",
+   "report": "",
+   "tags": [],
+   "attributes": {
+    "certificate": {
+     "fingerprint": "cert:aa459c5d65789efa1fb0f2b5840c078f900c582ade56deb713a6af9b1b8874de",
+     "kind": "domain-validated",
+     "lifetime_days": 90
+    }
+   }
+  },
+  {
+   "value": "northbank-secure-update.test",
+   "type": "domain",
+   "source": "syn-atlas",
+   "day": -40,
+   "classification": "unknown",
+   "score": null,
+   "category": "dns",
+   "summary": "First passive DNS answer recorded for northbank-secure-update.test.",
+   "report": "",
+   "tags": [],
+   "attributes": {
+    "dns": {
+     "a": [
+      "203.0.113.58",
+      "203.0.113.90"
+     ],
+     "ns": [
+      "ns1.larkspur.example"
+     ],
+     "ttl": 60
+    },
+    "whois": {
+     "registrar": "Larkspur Registrar",
+     "created_day": -41
+    }
+   }
+  },
+  {
+   "value": "northbank-secure-update.test",
+   "type": "domain",
+   "source": "syn-meridian",
+   "day": -39,
+   "classification": "unknown",
+   "score": null,
+   "category": "certificate",
+   "summary": "Certificate observed on northbank-secure-update.test (domain-validated, 90-day lifetime).",
+   "report": "",
+   "tags": [],
+   "attributes": {
+    "certificate": {
+     "fingerprint": "cert:aa459c5d65789efa1fb0f2b5840c078f900c582ade56deb713a6af9b1b8874de",
+     "kind": "domain-validated",
+     "lifetime_days": 90
+    }
+   }
+  },
+  {
+   "value": "payroll-emberpay.test",
+   "type": "domain",
+   "source": "syn-atlas",
+   "day": -26,
+   "classification": "unknown",
+   "score": null,
+   "category": "dns",
+   "summary": "First passive DNS answer recorded for payroll-emberpay.test.",
+   "report": "",
+   "tags": [],
+   "attributes": {
+    "dns": {
+     "a": [
+      "203.0.113.90"
+     ],
+     "ns": [
+      "ns1.larkspur.example"
+     ],
+     "ttl": 60
+    },
+    "whois": {
+     "registrar": "Larkspur Registrar",
+     "created_day": -27
+    }
+   }
+  },
+  {
+   "value": "payroll-emberpay.test",
+   "type": "domain",
+   "source": "syn-meridian",
+   "day": -25,
+   "classification": "unknown",
+   "score": null,
+   "category": "certificate",
+   "summary": "Certificate observed on payroll-emberpay.test (domain-validated, 90-day lifetime).",
+   "report": "",
+   "tags": [],
+   "attributes": {
+    "certificate": {
+     "fingerprint": "cert:aa459c5d65789efa1fb0f2b5840c078f900c582ade56deb713a6af9b1b8874de",
+     "kind": "domain-validated",
+     "lifetime_days": 90
+    }
+   }
+  },
+  {
+   "value": "secure-emberpay-login.test",
+   "type": "domain",
+   "source": "syn-atlas",
+   "day": -8,
+   "classification": "unknown",
+   "score": null,
+   "category": "dns",
+   "summary": "First passive DNS answer recorded for secure-emberpay-login.test.",
+   "report": "",
+   "tags": [],
+   "attributes": {
+    "dns": {
+     "a": [
+      "203.0.113.90"
+     ],
+     "ns": [
+      "ns1.larkspur.example"
+     ],
+     "ttl": 60
+    },
+    "whois": {
+     "registrar": "Larkspur Registrar",
+     "created_day": -9
+    }
+   },
+   "new": true
+  },
+  {
+   "value": "secure-emberpay-login.test",
+   "type": "domain",
+   "source": "syn-meridian",
+   "day": -8,
+   "classification": "unknown",
+   "score": null,
+   "category": "certificate",
+   "summary": "Certificate observed on secure-emberpay-login.test (domain-validated, 90-day lifetime).",
+   "report": "",
+   "tags": [],
+   "attributes": {
+    "certificate": {
+     "fingerprint": "cert:48d898af42f9588af3dc38fd08d194a3ea71ed12f2e377d1808b0d5290f75425",
+     "kind": "domain-validated",
+     "lifetime_days": 90
+    }
+   },
+   "new": true
+  },
+  {
+   "value": "emberpay-verify.test",
+   "type": "domain",
+   "source": "syn-harbor",
+   "day": -90,
+   "classification": "suspicious",
+   "score": 55,
+   "category": "phishing",
+   "summary": "Harbor classified emberpay-verify.test as suspicious (score 55).",
+   "report": "HRB-2217",
+   "tags": [
+    "credential-phishing"
+   ],
+   "attributes": {}
+  },
+  {
+   "value": "emberpay-verify.test",
+   "type": "domain",
+   "source": "syn-harbor",
+   "day": -78,
+   "classification": "malicious",
+   "score": 82,
+   "category": "phishing",
+   "summary": "Harbor classified emberpay-verify.test as malicious (score 82).",
+   "report": "HRB-2217",
+   "tags": [
+    "credential-phishing"
+   ],
+   "attributes": {}
+  },
+  {
+   "value": "emberpay-verify.test",
+   "type": "domain",
+   "source": "syn-harbor",
+   "day": -24,
+   "classification": "malicious",
+   "score": 91,
+   "category": "phishing",
+   "summary": "Harbor classified emberpay-verify.test as malicious (score 91).",
+   "report": "HRB-2217",
+   "tags": [
+    "credential-phishing"
+   ],
+   "attributes": {}
+  },
+  {
+   "value": "emberpay-verify.test",
+   "type": "domain",
+   "source": "syn-harbor",
+   "day": -4,
+   "classification": "malicious",
+   "score": 90,
+   "category": "phishing",
+   "summary": "Harbor classified emberpay-verify.test as malicious (score 90).",
+   "report": "HRB-2217",
+   "tags": [
+    "credential-phishing"
+   ],
+   "attributes": {}
+  },
+  {
+   "value": "account-northbank.test",
+   "type": "domain",
+   "source": "syn-harbor",
+   "day": -80,
+   "classification": "suspicious",
+   "score": 60,
+   "category": "phishing",
+   "summary": "Harbor classified account-northbank.test as suspicious (score 60).",
+   "report": "HRB-2217",
+   "tags": [
+    "credential-phishing"
+   ],
+   "attributes": {}
+  },
+  {
+   "value": "account-northbank.test",
+   "type": "domain",
+   "source": "syn-harbor",
+   "day": -66,
+   "classification": "malicious",
+   "score": 85,
+   "category": "phishing",
+   "summary": "Harbor classified account-northbank.test as malicious (score 85).",
+   "report": "HRB-2217",
+   "tags": [
+    "credential-phishing"
+   ],
+   "attributes": {}
+  },
+  {
+   "value": "account-northbank.test",
+   "type": "domain",
+   "source": "syn-harbor",
+   "day": -29,
+   "classification": "malicious",
+   "score": 88,
+   "category": "phishing",
+   "summary": "Harbor classified account-northbank.test as malicious (score 88).",
+   "report": "HRB-2217",
+   "tags": [
+    "credential-phishing"
+   ],
+   "attributes": {}
+  },
+  {
+   "value": "invoice-portal-sync.test",
+   "type": "domain",
+   "source": "syn-harbor",
+   "day": -60,
+   "classification": "suspicious",
+   "score": 48,
+   "category": "phishing",
+   "summary": "Harbor classified invoice-portal-sync.test as suspicious (score 48).",
+   "report": "",
+   "tags": [
+    "credential-phishing"
+   ],
+   "attributes": {}
+  },
+  {
+   "value": "invoice-portal-sync.test",
+   "type": "domain",
+   "source": "syn-harbor",
+   "day": -34,
+   "classification": "suspicious",
+   "score": 62,
+   "category": "phishing",
+   "summary": "Harbor classified invoice-portal-sync.test as suspicious (score 62).",
+   "report": "",
+   "tags": [
+    "credential-phishing"
+   ],
+   "attributes": {}
+  },
+  {
+   "value": "invoice-portal-sync.test",
+   "type": "domain",
+   "source": "syn-harbor",
+   "day": -7,
+   "classification": "malicious",
+   "score": 79,
+   "category": "phishing",
+   "summary": "Harbor classified invoice-portal-sync.test as malicious (score 79).",
+   "report": "",
+   "tags": [
+    "credential-phishing"
+   ],
+   "attributes": {}
+  },
+  {
+   "value": "northbank-secure-update.test",
+   "type": "domain",
+   "source": "syn-harbor",
+   "day": -33,
+   "classification": "suspicious",
+   "score": 58,
+   "category": "phishing",
+   "summary": "Harbor classified northbank-secure-update.test as suspicious (score 58).",
+   "report": "",
+   "tags": [
+    "credential-phishing"
+   ],
+   "attributes": {}
+  },
+  {
+   "value": "northbank-secure-update.test",
+   "type": "domain",
+   "source": "syn-harbor",
+   "day": -10,
+   "classification": "malicious",
+   "score": 84,
+   "category": "phishing",
+   "summary": "Harbor classified northbank-secure-update.test as malicious (score 84).",
+   "report": "",
+   "tags": [
+    "credential-phishing"
+   ],
+   "attributes": {}
+  },
+  {
+   "value": "payroll-emberpay.test",
+   "type": "domain",
+   "source": "syn-harbor",
+   "day": -20,
+   "classification": "suspicious",
+   "score": 52,
+   "category": "phishing",
+   "summary": "Harbor classified payroll-emberpay.test as suspicious (score 52).",
+   "report": "",
+   "tags": [
+    "credential-phishing"
+   ],
+   "attributes": {}
+  },
+  {
+   "value": "payroll-emberpay.test",
+   "type": "domain",
+   "source": "syn-harbor",
+   "day": -6,
+   "classification": "suspicious",
+   "score": 66,
+   "category": "phishing",
+   "summary": "Harbor classified payroll-emberpay.test as suspicious (score 66).",
+   "report": "",
+   "tags": [
+    "credential-phishing"
+   ],
+   "attributes": {}
+  },
+  {
+   "value": "secure-emberpay-login.test",
+   "type": "domain",
+   "source": "syn-harbor",
+   "day": -3,
+   "classification": "suspicious",
+   "score": 57,
+   "category": "phishing",
+   "summary": "Harbor classified secure-emberpay-login.test as suspicious (score 57).",
+   "report": "",
+   "tags": [
+    "credential-phishing"
+   ],
+   "attributes": {},
+   "new": true
+  },
+  {
+   "value": "emberpay-verify.test",
+   "type": "domain",
+   "source": "syn-quill",
+   "day": -75,
+   "classification": "malicious",
+   "score": 80,
+   "category": "phishing",
+   "summary": "Community report: fake EmberPay sign-in form.",
+   "report": "QF-0912",
+   "tags": [
+    "phishing"
+   ],
+   "attributes": {}
+  },
+  {
+   "value": "account-northbank.test",
+   "type": "domain",
+   "source": "syn-quill",
+   "day": -62,
+   "classification": "malicious",
+   "score": 75,
+   "category": "phishing",
+   "summary": "Community report: Northbank look-alike.",
+   "report": "QF-0912",
+   "tags": [
+    "phishing"
+   ],
+   "attributes": {}
+  },
+  {
+   "value": "invoice-portal-sync.test",
+   "type": "domain",
+   "source": "syn-quill",
+   "day": -50,
+   "classification": "benign",
+   "score": 10,
+   "category": "unrated",
+   "summary": "Community report: looks like a real invoicing portal.",
+   "report": "QF-1044",
+   "tags": [],
+   "attributes": {}
+  },
+  {
+   "value": "northbank-secure-update.test",
+   "type": "domain",
+   "source": "syn-quill",
+   "day": -9,
+   "classification": "malicious",
+   "score": 88,
+   "category": "phishing",
+   "summary": "Community report: asks for card PIN.",
+   "report": "QF-1190",
+   "tags": [
+    "phishing"
+   ],
+   "attributes": {}
+  },
+  {
+   "value": "payroll-emberpay.test",
+   "type": "domain",
+   "source": "syn-quill",
+   "day": -5,
+   "classification": "malicious",
+   "score": 70,
+   "category": "phishing",
+   "summary": "Community report: payroll-themed lure.",
+   "report": "QF-1190",
+   "tags": [
+    "phishing"
+   ],
+   "attributes": {}
+  },
+  {
+   "value": "secure-emberpay-login.test",
+   "type": "domain",
+   "source": "syn-quill",
+   "day": -7,
+   "classification": "benign",
+   "score": 8,
+   "category": "unrated",
+   "summary": "Community report: page returned a holding notice.",
+   "report": "QF-1201",
+   "tags": [],
+   "attributes": {},
+   "new": true
+  },
+  {
+   "value": "203.0.113.41",
+   "type": "ipv4",
+   "source": "syn-harbor",
+   "day": -84,
+   "classification": "unknown",
+   "score": null,
+   "category": "hosting",
+   "summary": "Harbor returned unknown for 203.0.113.41.",
+   "report": "",
+   "tags": [],
+   "attributes": {}
+  },
+  {
+   "value": "203.0.113.41",
+   "type": "ipv4",
+   "source": "syn-harbor",
+   "day": -64,
+   "classification": "suspicious",
+   "score": 55,
+   "category": "hosting",
+   "summary": "Harbor returned suspicious for 203.0.113.41.",
+   "report": "",
+   "tags": [],
+   "attributes": {}
+  },
+  {
+   "value": "203.0.113.41",
+   "type": "ipv4",
+   "source": "syn-harbor",
+   "day": -28,
+   "classification": "suspicious",
+   "score": 58,
+   "category": "hosting",
+   "summary": "Harbor returned suspicious for 203.0.113.41.",
+   "report": "",
+   "tags": [],
+   "attributes": {}
+  },
+  {
+   "value": "203.0.113.41",
+   "type": "ipv4",
+   "source": "syn-atlas",
+   "day": -84,
+   "classification": "unknown",
+   "score": null,
+   "category": "hosting",
+   "summary": "Hosting record for 203.0.113.41.",
+   "report": "",
+   "tags": [],
+   "attributes": {
+    "network": {
+     "asn": 64501,
+     "operator": "Tern Hosting (synthetic)",
+     "country": "ZZ"
+    }
+   }
+  },
+  {
+   "value": "203.0.113.58",
+   "type": "ipv4",
+   "source": "syn-harbor",
+   "day": -55,
+   "classification": "unknown",
+   "score": null,
+   "category": "hosting",
+   "summary": "Harbor returned unknown for 203.0.113.58.",
+   "report": "",
+   "tags": [],
+   "attributes": {}
+  },
+  {
+   "value": "203.0.113.58",
+   "type": "ipv4",
+   "source": "syn-harbor",
+   "day": -31,
+   "classification": "suspicious",
+   "score": 50,
+   "category": "hosting",
+   "summary": "Harbor returned suspicious for 203.0.113.58.",
+   "report": "",
+   "tags": [],
+   "attributes": {}
+  },
+  {
+   "value": "203.0.113.58",
+   "type": "ipv4",
+   "source": "syn-harbor",
+   "day": -8,
+   "classification": "malicious",
+   "score": 76,
+   "category": "hosting",
+   "summary": "Harbor returned malicious for 203.0.113.58.",
+   "report": "",
+   "tags": [],
+   "attributes": {}
+  },
+  {
+   "value": "203.0.113.58",
+   "type": "ipv4",
+   "source": "syn-atlas",
+   "day": -55,
+   "classification": "unknown",
+   "score": null,
+   "category": "hosting",
+   "summary": "Hosting record for 203.0.113.58.",
+   "report": "",
+   "tags": [],
+   "attributes": {
+    "network": {
+     "asn": 64501,
+     "operator": "Tern Hosting (synthetic)",
+     "country": "ZZ"
+    }
+   }
+  },
+  {
+   "value": "203.0.113.90",
+   "type": "ipv4",
+   "source": "syn-harbor",
+   "day": -11,
+   "classification": "suspicious",
+   "score": 49,
+   "category": "hosting",
+   "summary": "Harbor returned suspicious for 203.0.113.90.",
+   "report": "",
+   "tags": [],
+   "attributes": {}
+  },
+  {
+   "value": "203.0.113.90",
+   "type": "ipv4",
+   "source": "syn-harbor",
+   "day": -2,
+   "classification": "suspicious",
+   "score": 64,
+   "category": "hosting",
+   "summary": "Harbor returned suspicious for 203.0.113.90.",
+   "report": "",
+   "tags": [],
+   "attributes": {}
+  },
+  {
+   "value": "203.0.113.90",
+   "type": "ipv4",
+   "source": "syn-atlas",
+   "day": -11,
+   "classification": "unknown",
+   "score": null,
+   "category": "hosting",
+   "summary": "Hosting record for 203.0.113.90.",
+   "report": "",
+   "tags": [],
+   "attributes": {
+    "network": {
+     "asn": 64501,
+     "operator": "Tern Hosting (synthetic)",
+     "country": "ZZ"
+    }
+   }
+  },
+  {
+   "value": "cert:48d898af42f9588af3dc38fd08d194a3ea71ed12f2e377d1808b0d5290f75425",
+   "type": "certificate",
+   "source": "syn-meridian",
+   "day": -93,
+   "classification": "unknown",
+   "score": null,
+   "category": "certificate",
+   "summary": "Certificate first logged. Reused across unrelated host names.",
+   "report": "",
+   "tags": [],
+   "attributes": {
+    "certificate": {
+     "kind": "domain-validated",
+     "lifetime_days": 90,
+     "key_reuse": true
+    }
+   }
+  },
+  {
+   "value": "cert:aa459c5d65789efa1fb0f2b5840c078f900c582ade56deb713a6af9b1b8874de",
+   "type": "certificate",
+   "source": "syn-meridian",
+   "day": -67,
+   "classification": "unknown",
+   "score": null,
+   "category": "certificate",
+   "summary": "Certificate first logged.",
+   "report": "",
+   "tags": [],
+   "attributes": {
+    "certificate": {
+     "kind": "domain-validated",
+     "lifetime_days": 90,
+     "key_reuse": true
+    }
+   }
+  },
+  {
+   "value": "http://emberpay-verify.test/session/renew",
+   "type": "url",
+   "source": "syn-harbor",
+   "day": -77,
+   "classification": "malicious",
+   "score": 88,
+   "category": "phishing",
+   "summary": "URL hosts a credential form that imitates EmberPay.",
+   "report": "HRB-2217",
+   "tags": [
+    "credential-phishing"
+   ],
+   "attributes": {}
+  },
+  {
+   "value": "http://northbank-secure-update.test/files/statement.zip",
+   "type": "url",
+   "source": "syn-harbor",
+   "day": -10,
+   "classification": "malicious",
+   "score": 90,
+   "category": "malware-delivery",
+   "summary": "URL serves an archive flagged as a loader.",
+   "report": "HRB-2460",
+   "tags": [
+    "loader"
+   ],
+   "attributes": {}
+  },
+  {
+   "value": "d3ab6d39f33774aa40a4a80a4879cc900a5cfd2301591591523344afa5a985ff",
+   "type": "hash",
+   "source": "syn-harbor",
+   "day": -10,
+   "classification": "malicious",
+   "score": 90,
+   "category": "loader",
+   "summary": "Loader archive. Static analysis record supplied by Harbor.",
+   "report": "HRB-2460",
+   "tags": [
+    "loader"
+   ],
+   "attributes": {
+    "file": {
+     "kind": "zip",
+     "size_kb": 412
+    }
+   }
+  },
+  {
+   "value": "d3ab6d39f33774aa40a4a80a4879cc900a5cfd2301591591523344afa5a985ff",
+   "type": "hash",
+   "source": "syn-quill",
+   "day": -8,
+   "classification": "suspicious",
+   "score": 50,
+   "category": "unrated",
+   "summary": "Community report: unknown archive.",
+   "report": "QF-1190",
+   "tags": [],
+   "attributes": {}
+  },
+  {
+   "value": "cdn-telemetry-edge.test",
+   "type": "domain",
+   "source": "syn-atlas",
+   "day": -148,
+   "classification": "unknown",
+   "score": null,
+   "category": "dns",
+   "summary": "First passive DNS answer recorded for cdn-telemetry-edge.test.",
+   "report": "",
+   "tags": [],
+   "attributes": {
+    "dns": {
+     "a": [
+      "198.51.100.77",
+      "198.51.100.78"
+     ],
+     "ns": [
+      "ns4.oriel.example"
+     ],
+     "ttl": 60
+    },
+    "whois": {
+     "registrar": "Oriel Names",
+     "created_day": -150
+    }
+   }
+  },
+  {
+   "value": "cdn-telemetry-edge.test",
+   "type": "domain",
+   "source": "syn-meridian",
+   "day": -147,
+   "classification": "unknown",
+   "score": null,
+   "category": "certificate",
+   "summary": "Certificate observed on cdn-telemetry-edge.test (self-signed, 3650-day lifetime).",
+   "report": "",
+   "tags": [],
+   "attributes": {
+    "certificate": {
+     "fingerprint": "cert:b5c484e9bebce4270b71e73edd6fe7035f9af9c0f6d0824c301e8a6ccef3a1bb",
+     "kind": "self-signed",
+     "lifetime_days": 3650
+    }
+   }
+  },
+  {
+   "value": "relay-node-03.test",
+   "type": "domain",
+   "source": "syn-atlas",
+   "day": -110,
+   "classification": "unknown",
+   "score": null,
+   "category": "dns",
+   "summary": "First passive DNS answer recorded for relay-node-03.test.",
+   "report": "",
+   "tags": [],
+   "attributes": {
+    "dns": {
+     "a": [
+      "198.51.100.78",
+      "2001:db8:51::77"
+     ],
+     "ns": [
+      "ns4.oriel.example"
+     ],
+     "ttl": 60
+    },
+    "whois": {
+     "registrar": "Oriel Names",
+     "created_day": -112
+    }
+   }
+  },
+  {
+   "value": "relay-node-03.test",
+   "type": "domain",
+   "source": "syn-meridian",
+   "day": -109,
+   "classification": "unknown",
+   "score": null,
+   "category": "certificate",
+   "summary": "Certificate observed on relay-node-03.test (self-signed, 3650-day lifetime).",
+   "report": "",
+   "tags": [],
+   "attributes": {
+    "certificate": {
+     "fingerprint": "cert:b5c484e9bebce4270b71e73edd6fe7035f9af9c0f6d0824c301e8a6ccef3a1bb",
+     "kind": "self-signed",
+     "lifetime_days": 3650
+    }
+   }
+  },
+  {
+   "value": "sync-metrics-api.test",
+   "type": "domain",
+   "source": "syn-atlas",
+   "day": -57,
+   "classification": "unknown",
+   "score": null,
+   "category": "dns",
+   "summary": "First passive DNS answer recorded for sync-metrics-api.test.",
+   "report": "",
+   "tags": [],
+   "attributes": {
+    "dns": {
+     "a": [
+      "198.51.100.91"
+     ],
+     "ns": [
+      "ns4.oriel.example"
+     ],
+     "ttl": 60
+    },
+    "whois": {
+     "registrar": "Oriel Names",
+     "created_day": -58
+    }
+   }
+  },
+  {
+   "value": "sync-metrics-api.test",
+   "type": "domain",
+   "source": "syn-meridian",
+   "day": -56,
+   "classification": "unknown",
+   "score": null,
+   "category": "certificate",
+   "summary": "Certificate observed on sync-metrics-api.test (self-signed, 3650-day lifetime).",
+   "report": "",
+   "tags": [],
+   "attributes": {
+    "certificate": {
+     "fingerprint": "cert:b5c484e9bebce4270b71e73edd6fe7035f9af9c0f6d0824c301e8a6ccef3a1bb",
+     "kind": "self-signed",
+     "lifetime_days": 3650
+    }
+   }
+  },
+  {
+   "value": "cdn-telemetry-edge.test",
+   "type": "domain",
+   "source": "syn-harbor",
+   "day": -120,
+   "classification": "suspicious",
+   "score": 60,
+   "category": "c2",
+   "summary": "Harbor classified cdn-telemetry-edge.test as suspicious (score 60).",
+   "report": "HRB-1980",
+   "tags": [
+    "command-and-control"
+   ],
+   "attributes": {}
+  },
+  {
+   "value": "cdn-telemetry-edge.test",
+   "type": "domain",
+   "source": "syn-harbor",
+   "day": -72,
+   "classification": "malicious",
+   "score": 88,
+   "category": "c2",
+   "summary": "Harbor classified cdn-telemetry-edge.test as malicious (score 88).",
+   "report": "HRB-1980",
+   "tags": [
+    "command-and-control"
+   ],
+   "attributes": {}
+  },
+  {
+   "value": "cdn-telemetry-edge.test",
+   "type": "domain",
+   "source": "syn-harbor",
+   "day": -15,
+   "classification": "malicious",
+   "score": 94,
+   "category": "c2",
+   "summary": "Harbor classified cdn-telemetry-edge.test as malicious (score 94).",
+   "report": "HRB-1980",
+   "tags": [
+    "command-and-control"
+   ],
+   "attributes": {}
+  },
+  {
+   "value": "relay-node-03.test",
+   "type": "domain",
+   "source": "syn-harbor",
+   "day": -90,
+   "classification": "suspicious",
+   "score": 57,
+   "category": "c2",
+   "summary": "Harbor classified relay-node-03.test as suspicious (score 57).",
+   "report": "HRB-1980",
+   "tags": [
+    "command-and-control"
+   ],
+   "attributes": {}
+  },
+  {
+   "value": "relay-node-03.test",
+   "type": "domain",
+   "source": "syn-harbor",
+   "day": -40,
+   "classification": "malicious",
+   "score": 86,
+   "category": "c2",
+   "summary": "Harbor classified relay-node-03.test as malicious (score 86).",
+   "report": "HRB-1980",
+   "tags": [
+    "command-and-control"
+   ],
+   "attributes": {}
+  },
+  {
+   "value": "sync-metrics-api.test",
+   "type": "domain",
+   "source": "syn-harbor",
+   "day": -35,
+   "classification": "suspicious",
+   "score": 55,
+   "category": "c2",
+   "summary": "Harbor classified sync-metrics-api.test as suspicious (score 55).",
+   "report": "HRB-1980",
+   "tags": [
+    "command-and-control"
+   ],
+   "attributes": {}
+  },
+  {
+   "value": "sync-metrics-api.test",
+   "type": "domain",
+   "source": "syn-harbor",
+   "day": -12,
+   "classification": "malicious",
+   "score": 81,
+   "category": "c2",
+   "summary": "Harbor classified sync-metrics-api.test as malicious (score 81).",
+   "report": "HRB-1980",
+   "tags": [
+    "command-and-control"
+   ],
+   "attributes": {}
+  },
+  {
+   "value": "cdn-telemetry-edge.test",
+   "type": "domain",
+   "source": "syn-quill",
+   "day": -70,
+   "classification": "malicious",
+   "score": 90,
+   "category": "c2",
+   "summary": "Community report: periodic beacon destination.",
+   "report": "QF-0850",
+   "tags": [
+    "c2"
+   ],
+   "attributes": {}
+  },
+  {
+   "value": "relay-node-03.test",
+   "type": "domain",
+   "source": "syn-quill",
+   "day": -38,
+   "classification": "malicious",
+   "score": 78,
+   "category": "c2",
+   "summary": "Community report: beacon destination.",
+   "report": "QF-0850",
+   "tags": [
+    "c2"
+   ],
+   "attributes": {}
+  },
+  {
+   "value": "198.51.100.77",
+   "type": "ipv4",
+   "source": "syn-harbor",
+   "day": -118,
+   "classification": "suspicious",
+   "score": 58,
+   "category": "c2",
+   "summary": "Harbor returned suspicious for 198.51.100.77.",
+   "report": "",
+   "tags": [],
+   "attributes": {}
+  },
+  {
+   "value": "198.51.100.77",
+   "type": "ipv4",
+   "source": "syn-harbor",
+   "day": -71,
+   "classification": "malicious",
+   "score": 90,
+   "category": "c2",
+   "summary": "Harbor returned malicious for 198.51.100.77.",
+   "report": "",
+   "tags": [],
+   "attributes": {}
+  },
+  {
+   "value": "198.51.100.77",
+   "type": "ipv4",
+   "source": "syn-harbor",
+   "day": -14,
+   "classification": "malicious",
+   "score": 92,
+   "category": "c2",
+   "summary": "Harbor returned malicious for 198.51.100.77.",
+   "report": "",
+   "tags": [],
+   "attributes": {}
+  },
+  {
+   "value": "198.51.100.77",
+   "type": "ipv4",
+   "source": "syn-atlas",
+   "day": -118,
+   "classification": "unknown",
+   "score": null,
+   "category": "hosting",
+   "summary": "Hosting record for 198.51.100.77.",
+   "report": "",
+   "tags": [],
+   "attributes": {
+    "network": {
+     "asn": 64510,
+     "operator": "Fathom Transit (synthetic)",
+     "country": "ZZ"
+    }
+   }
+  },
+  {
+   "value": "198.51.100.78",
+   "type": "ipv4",
+   "source": "syn-harbor",
+   "day": -58,
+   "classification": "suspicious",
+   "score": 61,
+   "category": "c2",
+   "summary": "Harbor returned suspicious for 198.51.100.78.",
+   "report": "",
+   "tags": [],
+   "attributes": {}
+  },
+  {
+   "value": "198.51.100.78",
+   "type": "ipv4",
+   "source": "syn-harbor",
+   "day": -16,
+   "classification": "malicious",
+   "score": 84,
+   "category": "c2",
+   "summary": "Harbor returned malicious for 198.51.100.78.",
+   "report": "",
+   "tags": [],
+   "attributes": {}
+  },
+  {
+   "value": "198.51.100.78",
+   "type": "ipv4",
+   "source": "syn-atlas",
+   "day": -58,
+   "classification": "unknown",
+   "score": null,
+   "category": "hosting",
+   "summary": "Hosting record for 198.51.100.78.",
+   "report": "",
+   "tags": [],
+   "attributes": {
+    "network": {
+     "asn": 64510,
+     "operator": "Fathom Transit (synthetic)",
+     "country": "ZZ"
+    }
+   }
+  },
+  {
+   "value": "198.51.100.91",
+   "type": "ipv4",
+   "source": "syn-harbor",
+   "day": -34,
+   "classification": "suspicious",
+   "score": 54,
+   "category": "c2",
+   "summary": "Harbor returned suspicious for 198.51.100.91.",
+   "report": "",
+   "tags": [],
+   "attributes": {}
+  },
+  {
+   "value": "198.51.100.91",
+   "type": "ipv4",
+   "source": "syn-atlas",
+   "day": -34,
+   "classification": "unknown",
+   "score": null,
+   "category": "hosting",
+   "summary": "Hosting record for 198.51.100.91.",
+   "report": "",
+   "tags": [],
+   "attributes": {
+    "network": {
+     "asn": 64510,
+     "operator": "Fathom Transit (synthetic)",
+     "country": "ZZ"
+    }
+   }
+  },
+  {
+   "value": "2001:db8:51::77",
+   "type": "ipv6",
+   "source": "syn-harbor",
+   "day": -44,
+   "classification": "suspicious",
+   "score": 50,
+   "category": "c2",
+   "summary": "Harbor returned suspicious for 2001:db8:51::77.",
+   "report": "",
+   "tags": [],
+   "attributes": {}
+  },
+  {
+   "value": "2001:db8:51::77",
+   "type": "ipv6",
+   "source": "syn-atlas",
+   "day": -44,
+   "classification": "unknown",
+   "score": null,
+   "category": "hosting",
+   "summary": "Hosting record for 2001:db8:51::77.",
+   "report": "",
+   "tags": [],
+   "attributes": {
+    "network": {
+     "asn": 64510,
+     "operator": "Fathom Transit (synthetic)",
+     "country": "ZZ"
+    }
+   }
+  },
+  {
+   "value": "198.51.100.77",
+   "type": "ipv4",
+   "source": "syn-quill",
+   "day": -40,
+   "classification": "benign",
+   "score": 12,
+   "category": "unrated",
+   "summary": "Community report: shared hosting, no abuse seen.",
+   "report": "QF-1002",
+   "tags": [],
+   "attributes": {}
+  },
+  {
+   "value": "cert:b5c484e9bebce4270b71e73edd6fe7035f9af9c0f6d0824c301e8a6ccef3a1bb",
+   "type": "certificate",
+   "source": "syn-meridian",
+   "day": -147,
+   "classification": "suspicious",
+   "score": 60,
+   "category": "certificate",
+   "summary": "Self-signed, 10-year certificate reused by several hosts.",
+   "report": "",
+   "tags": [],
+   "attributes": {
+    "certificate": {
+     "kind": "self-signed",
+     "lifetime_days": 3650,
+     "key_reuse": true
+    }
+   }
+  },
+  {
+   "value": "e744e4c3800ed34f9065365c4e7c8ce8861cd3feec8ba77bb04f050e0f58c141",
+   "type": "hash",
+   "source": "syn-harbor",
+   "day": -72,
+   "classification": "malicious",
+   "score": 93,
+   "category": "backdoor",
+   "summary": "Relay agent sample.",
+   "report": "HRB-1980",
+   "tags": [
+    "backdoor"
+   ],
+   "attributes": {
+    "file": {
+     "kind": "elf",
+     "size_kb": 1180
+    }
+   }
+  },
+  {
+   "value": "c32ba6fc65e9907c61eef04438812e687b9c357b716f2c5fd3f8c599d032a94d",
+   "type": "hash",
+   "source": "syn-harbor",
+   "day": -12,
+   "classification": "malicious",
+   "score": 93,
+   "category": "backdoor",
+   "summary": "Relay agent sample.",
+   "report": "HRB-1980",
+   "tags": [
+    "backdoor"
+   ],
+   "attributes": {
+    "file": {
+     "kind": "elf",
+     "size_kb": 1180
+    }
+   }
+  },
+  {
+   "value": "promo-blast-mail.test",
+   "type": "domain",
+   "source": "syn-atlas",
+   "day": -205,
+   "classification": "unknown",
+   "score": null,
+   "category": "dns",
+   "summary": "First passive DNS answer recorded for promo-blast-mail.test.",
+   "report": "",
+   "tags": [],
+   "attributes": {
+    "dns": {
+     "a": [
+      "192.0.2.144"
+     ],
+     "ns": [
+      "ns1.greywater.example"
+     ],
+     "ttl": 3600
+    },
+    "whois": {
+     "registrar": "Greywater Domains",
+     "created_day": -210
+    }
+   }
+  },
+  {
+   "value": "deal-courier-news.test",
+   "type": "domain",
+   "source": "syn-atlas",
+   "day": -158,
+   "classification": "unknown",
+   "score": null,
+   "category": "dns",
+   "summary": "First passive DNS answer recorded for deal-courier-news.test.",
+   "report": "",
+   "tags": [],
+   "attributes": {
+    "dns": {
+     "a": [
+      "192.0.2.144"
+     ],
+     "ns": [
+      "ns1.greywater.example"
+     ],
+     "ttl": 3600
+    },
+    "whois": {
+     "registrar": "Greywater Domains",
+     "created_day": -160
+    }
+   }
+  },
+  {
+   "value": "promo-blast-mail.test",
+   "type": "domain",
+   "source": "syn-harbor",
+   "day": -100,
+   "classification": "suspicious",
+   "score": 38,
+   "category": "spam",
+   "summary": "Bulk unsolicited mail source.",
+   "report": "",
+   "tags": [
+    "bulk-mail"
+   ],
+   "attributes": {}
+  },
+  {
+   "value": "promo-blast-mail.test",
+   "type": "domain",
+   "source": "syn-harbor",
+   "day": -18,
+   "classification": "suspicious",
+   "score": 41,
+   "category": "spam",
+   "summary": "Bulk unsolicited mail source.",
+   "report": "",
+   "tags": [
+    "bulk-mail"
+   ],
+   "attributes": {}
+  },
+  {
+   "value": "deal-courier-news.test",
+   "type": "domain",
+   "source": "syn-harbor",
+   "day": -50,
+   "classification": "suspicious",
+   "score": 35,
+   "category": "spam",
+   "summary": "Bulk unsolicited mail source.",
+   "report": "",
+   "tags": [
+    "bulk-mail"
+   ],
+   "attributes": {}
+  },
+  {
+   "value": "promo-blast-mail.test",
+   "type": "domain",
+   "source": "syn-quill",
+   "day": -16,
+   "classification": "benign",
+   "score": 15,
+   "category": "unrated",
+   "summary": "Community report: a newsletter I signed up for.",
+   "report": "QF-1150",
+   "tags": [],
+   "attributes": {}
+  },
+  {
+   "value": "offers@promo-blast-mail.test",
+   "type": "email",
+   "source": "syn-harbor",
+   "day": -18,
+   "classification": "suspicious",
+   "score": 40,
+   "category": "spam",
+   "summary": "Sender address used in bulk mail.",
+   "report": "",
+   "tags": [
+    "bulk-mail"
+   ],
+   "attributes": {}
+  },
+  {
+   "value": "192.0.2.144",
+   "type": "ipv4",
+   "source": "syn-harbor",
+   "day": -17,
+   "classification": "suspicious",
+   "score": 36,
+   "category": "spam",
+   "summary": "Shared bulk-mail relay.",
+   "report": "",
+   "tags": [],
+   "attributes": {}
+  },
+  {
+   "value": "status.example",
+   "type": "domain",
+   "source": "syn-atlas",
+   "day": -900,
+   "classification": "unknown",
+   "score": null,
+   "category": "dns",
+   "summary": "First passive DNS answer recorded for status.example.",
+   "report": "",
+   "tags": [],
+   "attributes": {
+    "dns": {
+     "a": [
+      "192.0.2.10"
+     ],
+     "ns": [
+      "ns1.oriel.example"
+     ],
+     "ttl": 3600
+    },
+    "whois": {
+     "registrar": "Oriel Names",
+     "created_day": -2400
+    }
+   }
+  },
+  {
+   "value": "status.example",
+   "type": "domain",
+   "source": "syn-meridian",
+   "day": -60,
+   "classification": "unknown",
+   "score": null,
+   "category": "certificate",
+   "summary": "Certificate observed on status.example (organisation-validated, 365-day lifetime).",
+   "report": "",
+   "tags": [],
+   "attributes": {
+    "certificate": {
+     "fingerprint": "cert:018cce6a406d5b9770482d079fbac0f9aff4ff87060dc1d60dea1920c770bf83",
+     "kind": "organisation-validated",
+     "lifetime_days": 365
+    }
+   }
+  },
+  {
+   "value": "docs.example",
+   "type": "domain",
+   "source": "syn-atlas",
+   "day": -880,
+   "classification": "unknown",
+   "score": null,
+   "category": "dns",
+   "summary": "First passive DNS answer recorded for docs.example.",
+   "report": "",
+   "tags": [],
+   "attributes": {
+    "dns": {
+     "a": [
+      "192.0.2.10"
+     ],
+     "ns": [
+      "ns1.oriel.example"
+     ],
+     "ttl": 3600
+    },
+    "whois": {
+     "registrar": "Oriel Names",
+     "created_day": -2100
+    }
+   }
+  },
+  {
+   "value": "docs.example",
+   "type": "domain",
+   "source": "syn-meridian",
+   "day": -60,
+   "classification": "unknown",
+   "score": null,
+   "category": "certificate",
+   "summary": "Certificate observed on docs.example (organisation-validated, 365-day lifetime).",
+   "report": "",
+   "tags": [],
+   "attributes": {
+    "certificate": {
+     "fingerprint": "cert:018cce6a406d5b9770482d079fbac0f9aff4ff87060dc1d60dea1920c770bf83",
+     "kind": "organisation-validated",
+     "lifetime_days": 365
+    }
+   }
+  },
+  {
+   "value": "status.example",
+   "type": "domain",
+   "source": "syn-harbor",
+   "day": -140,
+   "classification": "benign",
+   "score": 3,
+   "category": "clean",
+   "summary": "Harbor returned a clean verdict for status.example.",
+   "report": "",
+   "tags": [],
+   "attributes": {}
+  },
+  {
+   "value": "status.example",
+   "type": "domain",
+   "source": "syn-harbor",
+   "day": -45,
+   "classification": "benign",
+   "score": 3,
+   "category": "clean",
+   "summary": "Harbor returned a clean verdict for status.example.",
+   "report": "",
+   "tags": [],
+   "attributes": {}
+  },
+  {
+   "value": "status.example",
+   "type": "domain",
+   "source": "syn-harbor",
+   "day": -3,
+   "classification": "benign",
+   "score": 3,
+   "category": "clean",
+   "summary": "Harbor returned a clean verdict for status.example.",
+   "report": "",
+   "tags": [],
+   "attributes": {}
+  },
+  {
+   "value": "status.example",
+   "type": "domain",
+   "source": "syn-quill",
+   "day": -20,
+   "classification": "benign",
+   "score": 2,
+   "category": "clean",
+   "summary": "Community report: legitimate.",
+   "report": "",
+   "tags": [],
+   "attributes": {}
+  },
+  {
+   "value": "docs.example",
+   "type": "domain",
+   "source": "syn-harbor",
+   "day": -140,
+   "classification": "benign",
+   "score": 3,
+   "category": "clean",
+   "summary": "Harbor returned a clean verdict for docs.example.",
+   "report": "",
+   "tags": [],
+   "attributes": {}
+  },
+  {
+   "value": "docs.example",
+   "type": "domain",
+   "source": "syn-harbor",
+   "day": -45,
+   "classification": "benign",
+   "score": 3,
+   "category": "clean",
+   "summary": "Harbor returned a clean verdict for docs.example.",
+   "report": "",
+   "tags": [],
+   "attributes": {}
+  },
+  {
+   "value": "docs.example",
+   "type": "domain",
+   "source": "syn-harbor",
+   "day": -3,
+   "classification": "benign",
+   "score": 3,
+   "category": "clean",
+   "summary": "Harbor returned a clean verdict for docs.example.",
+   "report": "",
+   "tags": [],
+   "attributes": {}
+  },
+  {
+   "value": "docs.example",
+   "type": "domain",
+   "source": "syn-quill",
+   "day": -20,
+   "classification": "benign",
+   "score": 2,
+   "category": "clean",
+   "summary": "Community report: legitimate.",
+   "report": "",
+   "tags": [],
+   "attributes": {}
+  },
+  {
+   "value": "192.0.2.10",
+   "type": "ipv4",
+   "source": "syn-harbor",
+   "day": -5,
+   "classification": "benign",
+   "score": 4,
+   "category": "clean",
+   "summary": "Shared content network edge.",
+   "report": "",
+   "tags": [],
+   "attributes": {}
+  },
+  {
+   "value": "192.0.2.10",
+   "type": "ipv4",
+   "source": "syn-atlas",
+   "day": -900,
+   "classification": "unknown",
+   "score": null,
+   "category": "hosting",
+   "summary": "Hosting record.",
+   "report": "",
+   "tags": [],
+   "attributes": {
+    "network": {
+     "asn": 64496,
+     "operator": "Halyard CDN (synthetic)",
+     "country": "ZZ"
+    }
+   }
+  }
+ ],
+ "links": [
+  {
+   "src": "emberpay-verify.test",
+   "src_type": "domain",
+   "rel": "resolves_to",
+   "dst": "203.0.113.41",
+   "dst_type": "ipv4",
+   "source": "syn-atlas",
+   "first": -94,
+   "last": -22,
+   "confidence": 0.95
+  },
+  {
+   "src": "emberpay-verify.test",
+   "src_type": "domain",
+   "rel": "resolves_to",
+   "dst": "203.0.113.58",
+   "dst_type": "ipv4",
+   "source": "syn-atlas",
+   "first": -21,
+   "last": -3,
+   "confidence": 0.95
+  },
+  {
+   "src": "emberpay-verify.test",
+   "src_type": "domain",
+   "rel": "presents_certificate",
+   "dst": "cert:48d898af42f9588af3dc38fd08d194a3ea71ed12f2e377d1808b0d5290f75425",
+   "dst_type": "certificate",
+   "source": "syn-meridian",
+   "first": -93,
+   "last": -0.4,
+   "confidence": 0.97
+  },
+  {
+   "src": "account-northbank.test",
+   "src_type": "domain",
+   "rel": "resolves_to",
+   "dst": "203.0.113.41",
+   "dst_type": "ipv4",
+   "source": "syn-atlas",
+   "first": -86,
+   "last": -30,
+   "confidence": 0.95
+  },
+  {
+   "src": "account-northbank.test",
+   "src_type": "domain",
+   "rel": "presents_certificate",
+   "dst": "cert:48d898af42f9588af3dc38fd08d194a3ea71ed12f2e377d1808b0d5290f75425",
+   "dst_type": "certificate",
+   "source": "syn-meridian",
+   "first": -85,
+   "last": -0.4,
+   "confidence": 0.97
+  },
+  {
+   "src": "invoice-portal-sync.test",
+   "src_type": "domain",
+   "rel": "resolves_to",
+   "dst": "203.0.113.58",
+   "dst_type": "ipv4",
+   "source": "syn-atlas",
+   "first": -68,
+   "last": -5,
+   "confidence": 0.95
+  },
+  {
+   "src": "invoice-portal-sync.test",
+   "src_type": "domain",
+   "rel": "presents_certificate",
+   "dst": "cert:aa459c5d65789efa1fb0f2b5840c078f900c582ade56deb713a6af9b1b8874de",
+   "dst_type": "certificate",
+   "source": "syn-meridian",
+   "first": -67,
+   "last": -0.4,
+   "confidence": 0.97
+  },
+  {
+   "src": "northbank-secure-update.test",
+   "src_type": "domain",
+   "rel": "resolves_to",
+   "dst": "203.0.113.58",
+   "dst_type": "ipv4",
+   "source": "syn-atlas",
+   "first": -40,
+   "last": -2,
+   "confidence": 0.95
+  },
+  {
+   "src": "northbank-secure-update.test",
+   "src_type": "domain",
+   "rel": "resolves_to",
+   "dst": "203.0.113.90",
+   "dst_type": "ipv4",
+   "source": "syn-atlas",
+   "first": -12,
+   "last": -1,
+   "confidence": 0.95
+  },
+  {
+   "src": "northbank-secure-update.test",
+   "src_type": "domain",
+   "rel": "presents_certificate",
+   "dst": "cert:aa459c5d65789efa1fb0f2b5840c078f900c582ade56deb713a6af9b1b8874de",
+   "dst_type": "certificate",
+   "source": "syn-meridian",
+   "first": -39,
+   "last": -0.4,
+   "confidence": 0.97
+  },
+  {
+   "src": "payroll-emberpay.test",
+   "src_type": "domain",
+   "rel": "resolves_to",
+   "dst": "203.0.113.90",
+   "dst_type": "ipv4",
+   "source": "syn-atlas",
+   "first": -26,
+   "last": -1,
+   "confidence": 0.95
+  },
+  {
+   "src": "payroll-emberpay.test",
+   "src_type": "domain",
+   "rel": "presents_certificate",
+   "dst": "cert:aa459c5d65789efa1fb0f2b5840c078f900c582ade56deb713a6af9b1b8874de",
+   "dst_type": "certificate",
+   "source": "syn-meridian",
+   "first": -25,
+   "last": -0.4,
+   "confidence": 0.97
+  },
+  {
+   "src": "secure-emberpay-login.test",
+   "src_type": "domain",
+   "rel": "resolves_to",
+   "dst": "203.0.113.90",
+   "dst_type": "ipv4",
+   "source": "syn-atlas",
+   "first": -8,
+   "last": -0.5,
+   "confidence": 0.95,
+   "new": true
+  },
+  {
+   "src": "secure-emberpay-login.test",
+   "src_type": "domain",
+   "rel": "presents_certificate",
+   "dst": "cert:48d898af42f9588af3dc38fd08d194a3ea71ed12f2e377d1808b0d5290f75425",
+   "dst_type": "certificate",
+   "source": "syn-meridian",
+   "first": -8,
+   "last": -0.4,
+   "confidence": 0.97,
+   "new": true
+  },
+  {
+   "src": "http://emberpay-verify.test/session/renew",
+   "src_type": "url",
+   "rel": "hosted_on",
+   "dst": "emberpay-verify.test",
+   "dst_type": "domain",
+   "source": "syn-harbor",
+   "first": -77,
+   "last": -4,
+   "confidence": 0.99
+  },
+  {
+   "src": "http://northbank-secure-update.test/files/statement.zip",
+   "src_type": "url",
+   "rel": "hosted_on",
+   "dst": "northbank-secure-update.test",
+   "dst_type": "domain",
+   "source": "syn-harbor",
+   "first": -10,
+   "last": -2,
+   "confidence": 0.99
+  },
+  {
+   "src": "http://northbank-secure-update.test/files/statement.zip",
+   "src_type": "url",
+   "rel": "delivers",
+   "dst": "d3ab6d39f33774aa40a4a80a4879cc900a5cfd2301591591523344afa5a985ff",
+   "dst_type": "hash",
+   "source": "syn-harbor",
+   "first": -10,
+   "last": -2,
+   "confidence": 0.92
+  },
+  {
+   "src": "cdn-telemetry-edge.test",
+   "src_type": "domain",
+   "rel": "resolves_to",
+   "dst": "198.51.100.77",
+   "dst_type": "ipv4",
+   "source": "syn-atlas",
+   "first": -148,
+   "last": -1,
+   "confidence": 0.95
+  },
+  {
+   "src": "cdn-telemetry-edge.test",
+   "src_type": "domain",
+   "rel": "resolves_to",
+   "dst": "198.51.100.78",
+   "dst_type": "ipv4",
+   "source": "syn-atlas",
+   "first": -60,
+   "last": -1,
+   "confidence": 0.95
+  },
+  {
+   "src": "cdn-telemetry-edge.test",
+   "src_type": "domain",
+   "rel": "presents_certificate",
+   "dst": "cert:b5c484e9bebce4270b71e73edd6fe7035f9af9c0f6d0824c301e8a6ccef3a1bb",
+   "dst_type": "certificate",
+   "source": "syn-meridian",
+   "first": -147,
+   "last": -0.4,
+   "confidence": 0.97
+  },
+  {
+   "src": "relay-node-03.test",
+   "src_type": "domain",
+   "rel": "resolves_to",
+   "dst": "198.51.100.78",
+   "dst_type": "ipv4",
+   "source": "syn-atlas",
+   "first": -110,
+   "last": -4,
+   "confidence": 0.95
+  },
+  {
+   "src": "relay-node-03.test",
+   "src_type": "domain",
+   "rel": "resolves_to",
+   "dst": "2001:db8:51::77",
+   "dst_type": "ipv6",
+   "source": "syn-atlas",
+   "first": -45,
+   "last": -4,
+   "confidence": 0.95
+  },
+  {
+   "src": "relay-node-03.test",
+   "src_type": "domain",
+   "rel": "presents_certificate",
+   "dst": "cert:b5c484e9bebce4270b71e73edd6fe7035f9af9c0f6d0824c301e8a6ccef3a1bb",
+   "dst_type": "certificate",
+   "source": "syn-meridian",
+   "first": -109,
+   "last": -0.4,
+   "confidence": 0.97
+  },
+  {
+   "src": "sync-metrics-api.test",
+   "src_type": "domain",
+   "rel": "resolves_to",
+   "dst": "198.51.100.91",
+   "dst_type": "ipv4",
+   "source": "syn-atlas",
+   "first": -57,
+   "last": -2,
+   "confidence": 0.95
+  },
+  {
+   "src": "sync-metrics-api.test",
+   "src_type": "domain",
+   "rel": "presents_certificate",
+   "dst": "cert:b5c484e9bebce4270b71e73edd6fe7035f9af9c0f6d0824c301e8a6ccef3a1bb",
+   "dst_type": "certificate",
+   "source": "syn-meridian",
+   "first": -56,
+   "last": -0.4,
+   "confidence": 0.97
+  },
+  {
+   "src": "e744e4c3800ed34f9065365c4e7c8ce8861cd3feec8ba77bb04f050e0f58c141",
+   "src_type": "hash",
+   "rel": "communicates_with",
+   "dst": "cdn-telemetry-edge.test",
+   "dst_type": "domain",
+   "source": "syn-harbor",
+   "first": -72,
+   "last": -15,
+   "confidence": 0.93
+  },
+  {
+   "src": "c32ba6fc65e9907c61eef04438812e687b9c357b716f2c5fd3f8c599d032a94d",
+   "src_type": "hash",
+   "rel": "communicates_with",
+   "dst": "sync-metrics-api.test",
+   "dst_type": "domain",
+   "source": "syn-harbor",
+   "first": -12,
+   "last": -2,
+   "confidence": 0.9
+  },
+  {
+   "src": "d3ab6d39f33774aa40a4a80a4879cc900a5cfd2301591591523344afa5a985ff",
+   "src_type": "hash",
+   "rel": "communicates_with",
+   "dst": "cdn-telemetry-edge.test",
+   "dst_type": "domain",
+   "source": "syn-harbor",
+   "first": -9,
+   "last": -2,
+   "confidence": 0.84
+  },
+  {
+   "src": "promo-blast-mail.test",
+   "src_type": "domain",
+   "rel": "resolves_to",
+   "dst": "192.0.2.144",
+   "dst_type": "ipv4",
+   "source": "syn-atlas",
+   "first": -205,
+   "last": -1,
+   "confidence": 0.95
+  },
+  {
+   "src": "deal-courier-news.test",
+   "src_type": "domain",
+   "rel": "resolves_to",
+   "dst": "192.0.2.144",
+   "dst_type": "ipv4",
+   "source": "syn-atlas",
+   "first": -158,
+   "last": -2,
+   "confidence": 0.95
+  },
+  {
+   "src": "offers@promo-blast-mail.test",
+   "src_type": "email",
+   "rel": "sent_from",
+   "dst": "promo-blast-mail.test",
+   "dst_type": "domain",
+   "source": "syn-harbor",
+   "first": -100,
+   "last": -16,
+   "confidence": 0.95
+  },
+  {
+   "src": "status.example",
+   "src_type": "domain",
+   "rel": "resolves_to",
+   "dst": "192.0.2.10",
+   "dst_type": "ipv4",
+   "source": "syn-atlas",
+   "first": -900,
+   "last": -0.2,
+   "confidence": 0.95
+  },
+  {
+   "src": "status.example",
+   "src_type": "domain",
+   "rel": "presents_certificate",
+   "dst": "cert:018cce6a406d5b9770482d079fbac0f9aff4ff87060dc1d60dea1920c770bf83",
+   "dst_type": "certificate",
+   "source": "syn-meridian",
+   "first": -60,
+   "last": -0.4,
+   "confidence": 0.97
+  },
+  {
+   "src": "docs.example",
+   "src_type": "domain",
+   "rel": "resolves_to",
+   "dst": "192.0.2.10",
+   "dst_type": "ipv4",
+   "source": "syn-atlas",
+   "first": -880,
+   "last": -0.2,
+   "confidence": 0.95
+  },
+  {
+   "src": "docs.example",
+   "src_type": "domain",
+   "rel": "presents_certificate",
+   "dst": "cert:018cce6a406d5b9770482d079fbac0f9aff4ff87060dc1d60dea1920c770bf83",
+   "dst_type": "certificate",
+   "source": "syn-meridian",
+   "first": -60,
+   "last": -0.4,
+   "confidence": 0.97
+  }
+ ],
+ "assets": [
+  {
+   "name": "Finance workstation FIN-07",
+   "kind": "workstation",
+   "criticality": 4
+  },
+  {
+   "name": "Payroll server PAY-01",
+   "kind": "server",
+   "criticality": 5
+  },
+  {
+   "name": "Mail gateway MX-02",
+   "kind": "gateway",
+   "criticality": 4
+  },
+  {
+   "name": "Identity provider IDP-01",
+   "kind": "identity",
+   "criticality": 5
+  },
+  {
+   "name": "Build runner CI-11",
+   "kind": "server",
+   "criticality": 3
+  },
+  {
+   "name": "Analyst laptop SEC-03",
+   "kind": "workstation",
+   "criticality": 2
+  },
+  {
+   "name": "Customer portal WEB-04",
+   "kind": "server",
+   "criticality": 5
+  },
+  {
+   "name": "Reception kiosk LOB-01",
+   "kind": "workstation",
+   "criticality": 1
+  }
+ ],
+ "events": [
+  {
+   "day": -79.4,
+   "type": "phishing_email",
+   "title": "Lure mail delivered to finance mailbox",
+   "severity": 3,
+   "indicator": "emberpay-verify.test",
+   "asset": 2,
+   "incident": 1,
+   "status": "observed",
+   "attributes": {
+    "recipients": 6
+   }
+  },
+  {
+   "day": -79.32,
+   "type": "link_click",
+   "title": "User opened the EmberPay link",
+   "severity": 3,
+   "indicator": "http://emberpay-verify.test/session/renew",
+   "asset": 0,
+   "incident": 1,
+   "status": "observed",
+   "attributes": {}
+  },
+  {
+   "day": -79.31,
+   "type": "credential_submit",
+   "title": "Form post to the look-alike page",
+   "severity": 4,
+   "indicator": "emberpay-verify.test",
+   "asset": 0,
+   "incident": 1,
+   "status": "observed",
+   "attributes": {}
+  },
+  {
+   "day": -79.05,
+   "type": "unusual_login",
+   "title": "Sign-in from an address never seen before",
+   "severity": 4,
+   "indicator": "203.0.113.41",
+   "asset": 3,
+   "incident": 1,
+   "status": "observed",
+   "attributes": {}
+  },
+  {
+   "day": -78.9,
+   "type": "mfa_change",
+   "title": "New MFA device enrolled minutes after sign-in",
+   "severity": 4,
+   "indicator": null,
+   "asset": 3,
+   "incident": 1,
+   "status": "observed",
+   "attributes": {}
+  },
+  {
+   "day": -78.1,
+   "type": "mail_rule",
+   "title": "Mailbox forwarding rule created",
+   "severity": 3,
+   "indicator": null,
+   "asset": 2,
+   "incident": 1,
+   "status": "unconfirmed",
+   "attributes": {}
+  },
+  {
+   "day": -77.6,
+   "type": "containment",
+   "title": "Session revoked and credentials reset",
+   "severity": 1,
+   "indicator": null,
+   "asset": 3,
+   "incident": 1,
+   "status": "observed",
+   "attributes": {}
+  },
+  {
+   "day": -9.6,
+   "type": "phishing_email",
+   "title": "Statement-themed mail delivered to payroll",
+   "severity": 3,
+   "indicator": "northbank-secure-update.test",
+   "asset": 2,
+   "incident": 2,
+   "status": "observed",
+   "attributes": {
+    "recipients": 2
+   }
+  },
+  {
+   "day": -9.52,
+   "type": "file_download",
+   "title": "Archive downloaded from the linked page",
+   "severity": 4,
+   "indicator": "http://northbank-secure-update.test/files/statement.zip",
+   "asset": 1,
+   "incident": 2,
+   "status": "observed",
+   "attributes": {}
+  },
+  {
+   "day": -9.5,
+   "type": "malware_detected",
+   "title": "Endpoint agent flagged the archive as a loader",
+   "severity": 4,
+   "indicator": "d3ab6d39f33774aa40a4a80a4879cc900a5cfd2301591591523344afa5a985ff",
+   "asset": 1,
+   "incident": 2,
+   "status": "observed",
+   "attributes": {}
+  },
+  {
+   "day": -9.2,
+   "type": "c2_beacon",
+   "title": "Periodic outbound connection every 300 s",
+   "severity": 5,
+   "indicator": "cdn-telemetry-edge.test",
+   "asset": 1,
+   "incident": 2,
+   "status": "observed",
+   "attributes": {
+    "interval_s": 300
+   }
+  },
+  {
+   "day": -8.7,
+   "type": "c2_beacon",
+   "title": "Same destination contacted from the build runner",
+   "severity": 5,
+   "indicator": "198.51.100.77",
+   "asset": 4,
+   "incident": 2,
+   "status": "observed",
+   "attributes": {
+    "interval_s": 300
+   }
+  },
+  {
+   "day": -8.1,
+   "type": "data_transfer",
+   "title": "Outbound transfer above baseline",
+   "severity": 4,
+   "indicator": "198.51.100.78",
+   "asset": 1,
+   "incident": 2,
+   "status": "unconfirmed",
+   "attributes": {
+    "megabytes": 184
+   }
+  },
+  {
+   "day": -17.5,
+   "type": "phishing_email",
+   "title": "Bulk mail wave to shared inboxes",
+   "severity": 1,
+   "indicator": "promo-blast-mail.test",
+   "asset": 2,
+   "incident": 3,
+   "status": "observed",
+   "attributes": {
+    "recipients": 310
+   }
+  },
+  {
+   "day": -16.2,
+   "type": "phishing_email",
+   "title": "Second bulk mail wave",
+   "severity": 1,
+   "indicator": "offers@promo-blast-mail.test",
+   "asset": 2,
+   "incident": 3,
+   "status": "observed",
+   "attributes": {
+    "recipients": 280
+   }
+  },
+  {
+   "day": -6.3,
+   "type": "link_click",
+   "title": "Payroll link opened from finance workstation",
+   "severity": 2,
+   "indicator": "payroll-emberpay.test",
+   "asset": 0,
+   "incident": null,
+   "status": "observed",
+   "attributes": {}
+  },
+  {
+   "day": -1.4,
+   "type": "link_click",
+   "title": "Sign-in link opened from the customer portal team",
+   "severity": 2,
+   "indicator": "secure-emberpay-login.test",
+   "asset": 6,
+   "incident": null,
+   "status": "observed",
+   "attributes": {}
+  }
+ ],
+ "incidents": [
+  {
+   "ref": 1,
+   "title": "EmberPay credential phishing",
+   "severity": "high",
+   "status": "closed",
+   "opened": -79.0,
+   "closed": -74.0,
+   "description": "Finance user submitted credentials to a look-alike EmberPay page.",
+   "indicators": [
+    "emberpay-verify.test",
+    "account-northbank.test",
+    "http://emberpay-verify.test/session/renew",
+    "203.0.113.41"
+   ]
+  },
+  {
+   "ref": 2,
+   "title": "Loader on payroll server with outbound relay traffic",
+   "severity": "critical",
+   "status": "investigating",
+   "opened": -9.4,
+   "closed": null,
+   "description": "Statement-themed lure delivered a loader. Two assets contacted known relay infrastructure.",
+   "indicators": [
+    "northbank-secure-update.test",
+    "http://northbank-secure-update.test/files/statement.zip",
+    "d3ab6d39f33774aa40a4a80a4879cc900a5cfd2301591591523344afa5a985ff",
+    "cdn-telemetry-edge.test",
+    "198.51.100.77"
+   ]
+  },
+  {
+   "ref": 3,
+   "title": "Bulk mail waves to shared inboxes",
+   "severity": "low",
+   "status": "open",
+   "opened": -17.0,
+   "closed": null,
+   "description": "Unsolicited bulk mail. No credential or malware component seen.",
+   "indicators": [
+    "promo-blast-mail.test",
+    "offers@promo-blast-mail.test"
+   ]
+  }
+ ],
+ "analysed": [
+  "emberpay-verify.test",
+  "account-northbank.test",
+  "invoice-portal-sync.test",
+  "northbank-secure-update.test",
+  "payroll-emberpay.test",
+  "cdn-telemetry-edge.test",
+  "relay-node-03.test",
+  "sync-metrics-api.test",
+  "promo-blast-mail.test",
+  "status.example",
+  "docs.example",
+  "198.51.100.77",
+  "d3ab6d39f33774aa40a4a80a4879cc900a5cfd2301591591523344afa5a985ff",
+  "http://emberpay-verify.test/session/renew"
+ ],
+ "suggested": [
+  "secure-emberpay-login.test"
+ ],
+ "protected_brands": [
+  "emberpay",
+  "northbank"
+ ]
+}

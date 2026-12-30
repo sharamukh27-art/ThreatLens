@@ -1,0 +1,12 @@
+# Render Blueprint: New > Blueprint > pick this repository.
+services:
+  - type: web
+    name: threatlens-by-shar
+    runtime: docker
+    plan: free
+    healthCheckPath: /api/v1/system/health
+    envVars:
+      - { key: ENVIRONMENT, value: production }
+      - { key: COOKIE_SECURE, value: "true" }
+      - { key: DEMO_MODE, value: "true" }
+      - { key: JWT_SECRET, generateValue: true }
