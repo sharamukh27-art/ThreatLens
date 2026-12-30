@@ -32,6 +32,8 @@ The root `Dockerfile` puts the whole site in one container behind one address, a
 
 On the free plan the site sleeps after 15 idle minutes and takes a minute or more to wake. It also resets then: new accounts and changes are lost, and the demo workspace is seeded again. To keep data, add a Postgres database and set `DATABASE_URL`.
 
+**Netlify** hosts files only, so `netlify.toml` publishes the recorded demo there. It looks the same but replays saved answers. New submissions need the full version.
+
 Any other Docker host works too. It needs about 512 MB of memory, `JWT_SECRET`, `ENVIRONMENT=production`, `COOKIE_SECURE=true` and HTTPS.
 
 ## Two-minute demo
