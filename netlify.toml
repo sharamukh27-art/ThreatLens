@@ -2,7 +2,7 @@
 # real backend. To host the full version with live investigations, use render.yaml.
 [build]
   base = "frontend"
-  command = "npm run build:recorded"
+  command = "npm run build:recorded && cp ../docs/assets/threatlens-demo.mp4 ../docs/assets/social-preview.jpg dist-recorded/"
   publish = "dist-recorded"
 
 [build.environment]

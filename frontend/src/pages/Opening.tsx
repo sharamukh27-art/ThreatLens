@@ -110,7 +110,7 @@ export default function Opening() {
               <h1 className="font-display text-[clamp(38px,8.4vw,124px)] font-medium leading-[0.92] tracking-[-0.045em] [text-shadow:0_2px_40px_#070707]">
                 {['The invisible', 'has a pattern.'].map((l, i) => <span key={l} className="block overflow-hidden pb-[0.08em]"><span className="rise block" style={{ animationDuration: '1.1s', animationDelay: `${0.1 + i * 0.16}s` }}>{l}</span></span>)}
               </h1>
-              <p className="rise mt-5 max-w-[46ch] text-[clamp(15px,1.5vw,19px)] text-ink/90 [text-shadow:0_1px_14px_#070707]" style={{ animationDelay: '0.55s' }}>Discover the connections. Understand the threat. See what comes next.</p>
+              <p className="rise mt-5 max-w-[58ch] [text-wrap:balance] text-[clamp(15px,1.5vw,19px)] text-ink/90 [text-shadow:0_1px_14px_#070707]" style={{ animationDelay: '0.55s' }}>Discover the connections. Understand the threat. See what comes next.</p>
               <div className="rise mt-8 flex flex-wrap justify-center gap-3" style={{ animationDelay: '0.75s' }}>
                 <button onClick={enter} disabled={phase === 'leaving'} className="btn btn-hot !min-h-12 !px-7 !text-[15px]">Enter intelligence</button>
                 <button onClick={() => document.getElementById('system')?.scrollIntoView({ behavior: reduced ? 'auto' : 'smooth' })} className="btn btn-line !min-h-12 bg-void/60 !px-7 !text-[15px]">Explore the system</button>

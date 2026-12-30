@@ -66,7 +66,7 @@ export default function Overview() {
   return (
     <div className="space-y-4">
       <section className="relative -mx-4 -mt-6 overflow-hidden sm:-mx-6">
-        <div className="relative h-[min(72vh,560px)] lg:h-[min(76vh,720px)]">
+        <div className="relative h-[min(72vh,560px)] lg:h-[max(690px,min(76vh,760px))]">
           {graph.data && graph.data.nodes.length > 0 && <div className="absolute inset-x-0 bottom-0 top-28 lg:top-0"><NetworkCore graph={graph.data} /></div>}
           <div className="pointer-events-none absolute left-4 top-6 z-10 sm:left-6">
             <h1 className="text-[clamp(30px,4.6vw,60px)] lg:max-w-[9ch] leading-[0.98]">Intelligence overview</h1>
